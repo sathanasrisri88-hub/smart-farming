@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Farming App Advanced</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <header>
+    <h2>🌱 Smart Farming</h2>
+    <button onclick="darkMode()">🌙 Dark Mode</button>
+  </header>
+
+  <div class="cards-container">
+    <div class="card" id="soil-card">
+      <h3>Soil Monitoring</h3>
+      <p>Moisture: <span id="moisture">0</span>%</p>
+    </div>
+
+    <div class="card" id="crop-card">
+      <h3>Crop Info</h3>
+      <p>Current Crops: Wheat, Corn</p>
+    </div>
+
+    <div class="card" id="dashboard-card">
+      <h3>Dashboard</h3>
+      <p>Soil Health: Good</p>
+    </div>
+
+    <div class="card" id="weather-card">
+      <h3>Weather 🌦️</h3>
+      <p>Temp: <span id="temp">28</span>°C</p>
+      <p>Humidity: <span id="humidity">60</span>%</p>
+    </div>
+
+    <div class="card" id="ai-card">
+      <h3>AI Crop Suggestion 🌾</h3>
+      <p id="crop-suggestion">Suggested: Rice</p>
+    </div>
+  </div>
+
+  <footer>
+    <button onclick="notify()">🔔 Check Alert</button>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
